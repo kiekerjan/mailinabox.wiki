@@ -2,5 +2,12 @@
 
 ## Configuration
 
-[Vanilla](https://github.com/kiekerjan/mailinabox/wiki/config_vanilla)  
-[KiekerJan](https://github.com/kiekerjan/mailinabox/wiki/config_kiekerjan)
+### Vanilla 
+
+This applies to upstream
+
+[Vanilla](https://github.com/kiekerjan/mailinabox/wiki/vanilla/)  
+
+### KiekerJan edition
+
+[Geo IP Blocking](https://github.com/kiekerjan/mailinabox/wiki/kiekerjan/geoipblocking)
