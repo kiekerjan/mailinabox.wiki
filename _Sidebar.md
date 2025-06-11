@@ -4,7 +4,7 @@
 
 ### Vanilla 
 
-This applies to upstream
+This applies to upstream  
 [Upgrading](https://github.com/kiekerjan/mailinabox/wiki/vanilla/upgrading)  
 
 ### KiekerJan edition
