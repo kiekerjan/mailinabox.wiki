@@ -5,9 +5,7 @@
 ### Vanilla 
 
 This applies to upstream
-
-[Vanilla](https://github.com/kiekerjan/mailinabox/wiki/vanilla/)  
+[Upgrading](https://github.com/kiekerjan/mailinabox/wiki/vanilla/upgrading)  
 
 ### KiekerJan edition
-
 [Geo IP Blocking](https://github.com/kiekerjan/mailinabox/wiki/kiekerjan/geoipblocking)
